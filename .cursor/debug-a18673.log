@@ -1,0 +1,13 @@
+{"sessionId":"a18673","location":"app.js","message":"app.js executed","data":{},"hypothesisId":"B","timestamp":1772784242391}
+{"sessionId":"a18673","location":"app.js","message":"DOMContentLoaded fired","data":{},"hypothesisId":"C","timestamp":1772784242391}
+{"sessionId":"a18673","location":"app.js","message":"element lookup","data":{"id":"btnCaptcha","found":true},"hypothesisId":"C","timestamp":1772784242392}
+{"sessionId":"a18673","location":"app.js","message":"element lookup","data":{"id":"btnSendSms","found":true},"hypothesisId":"C","timestamp":1772784242392}
+{"sessionId":"a18673","location":"app.js","message":"element lookup","data":{"id":"btnRegister","found":true},"hypothesisId":"C","timestamp":1772784242392}
+{"sessionId":"a18673","location":"app.js","message":"button clicked","data":{"id":"btnCaptcha"},"hypothesisId":"A","timestamp":1772784243272}
+{"sessionId":"a18673","location":"app.js","message":"button clicked","data":{"id":"btnSendSms"},"hypothesisId":"A","timestamp":1772784247495}
+{"sessionId":"a18673","location":"app.js","message":"button clicked","data":{"id":"btnCaptcha"},"hypothesisId":"A","timestamp":1772784258303}
+{"sessionId":"a18673","location":"app.js","message":"button clicked","data":{"id":"btnSendSms"},"hypothesisId":"A","timestamp":1772784261183}
+{"sessionId":"a18673","location":"app.js","message":"button clicked","data":{"id":"btnRegister"},"hypothesisId":"A","timestamp":1772784291416}
+{"sessionId":"a18673","location":"app.js","message":"button clicked","data":{"id":"btnSendSms"},"hypothesisId":"A","timestamp":1772784296200}
+{"sessionId":"a18673","location":"app.js","message":"button clicked","data":{"id":"btnCaptcha"},"hypothesisId":"A","timestamp":1772784298392}
+{"sessionId":"a18673","location":"app.js","message":"button clicked","data":{"id":"btnSendSms"},"hypothesisId":"A","timestamp":1772784309591}

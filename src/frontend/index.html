@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SMS Register</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+    <script defer src="/static/app.js"></script>
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <div class="title">SMS Register</div>
+        <label class="mock">
+          <input id="mockMode" type="checkbox" checked />
+          模拟成功（不实际调用短信/注册接口）
+        </label>
+      </header>
+
+      <section class="card">
+        <div class="row">
+          <button id="btnCaptcha" class="btn">获取验证码</button>
+          <div class="spacer"></div>
+          <input id="captchaKey" class="output" readonly placeholder="captcha_key（从响应头 X-Captcha-Key 获取）" />
+        </div>
+        <div class="row row-sub">
+          <img id="captchaImg" class="captcha-img" alt="captcha" />
+          <input id="captchaValue" class="input" placeholder="输入图片中的 4 位数字" />
+          <div id="captchaResult" class="hint"></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="row">
+          <button id="btnSendSms" class="btn">发送短信</button>
+          <div class="spacer"></div>
+          <input id="smsResult" class="output" readonly placeholder="结果" />
+        </div>
+        <div class="row row-sub">
+          <input id="smsPhone" class="input" placeholder="手机号（例：13900001234）" value="13900001234" />
+          <input id="smsUsername" class="input" placeholder="用户名（例：alice）" value="alice" />
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="row">
+          <button id="btnRegister" class="btn">注册</button>
+          <div class="spacer"></div>
+          <input id="registerResult" class="output" readonly placeholder="结果" />
+        </div>
+        <div class="row row-sub">
+          <input id="regPhone" class="input" placeholder="手机号" value="13900001234" />
+          <input id="regUsername" class="input" placeholder="用户名" value="alice" />
+          <input id="regPassword" class="input" placeholder="密码" value="secret" />
+          <input id="regSmsCode" class="input" placeholder="短信验证码（6 位）" value="123456" />
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
+

@@ -1,6 +1,9 @@
 from typing import Optional
+from pathlib import Path
 
 from fastapi import FastAPI
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 
 from cache.store import TTLCodeStore
 from captcha_svc.service import CaptchaService
@@ -33,6 +36,20 @@ def create_app(
     )
 
     app = FastAPI(title="SMS Register API")
+
+    frontend_dir = Path(__file__).resolve().parents[1] / "frontend"
+    static_dir = frontend_dir / "static"
+    if static_dir.exists():
+        app.mount("/static", StaticFiles(directory=str(static_dir)), name="static")
+
+    index_path = frontend_dir / "index.html"
+
+    @app.get("/")
+    async def index():
+        if index_path.exists():
+            return FileResponse(str(index_path), media_type="text/html")
+        return {"ok": True, "message": "frontend not found"}
+
     app.state.captcha_service = _captcha_service
     if sms_service is not None:
         app.state.sms_service = sms_service
